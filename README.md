@@ -10,20 +10,7 @@ A classic two-player Tic Tac Toe game built using <b>React, JavaScript, HTML5, a
   <img src="https://img.shields.io/badge/HTML5-Markup-orange?style=for-the-badge&logo=html5">
   <img src="https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge&logo=css3">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge">
-</p>
-
----
-
-## 🎮 Game Preview
-
-<p align="center">
-<img src="preview.png" width="500">
-</p>
-
-*(Add a screenshot of your game and name it `preview.png` in your repository)*
-
----
-
+  
 ## ✨ Features
 
 - ❌⭕ Two-player gameplay (X vs O)
